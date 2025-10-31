@@ -11,3 +11,5 @@ Walk to campus and enjoy 2 reserved parking spots. Full laundry on-site. First, 
 required. $1,699/mo. No smoking no pets please contact thomasjelder@hotmail.com or 413.207.7676
 This apartment has been enjoyed by students, faculty, staff and professionals for the past 15 years and is
 recognized as a well kept and attended to home. Landlord is well respected (at least I’ve been told :))
+  
+More pictures can be found here: https://www.flickr.com/photos/48441312@N04/albums/72157624495963854/
