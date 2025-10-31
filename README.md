@@ -1,5 +1,5 @@
 # 749mainstwebsite
-749 Main St. Williamstown pictures and info
+
 749 Main St. Williamstown MA, 01267 #1 First Floor
 2 Bedrooms, 1 Full Bath ~1000 sq.ft
 This beautiful flat is located just steps from the Williamstown Theater Festival, Williams College,
