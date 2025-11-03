@@ -1,6 +1,7 @@
 # 749mainstwebsite
 
 749 Main St. Williamstown MA, 01267 #1 First Floor
+Available 1/1/26 full futnished
 2 Bedrooms, 1 Full Bath ~1000 sq.ft
 This beautiful flat is located just steps from the Williamstown Theater Festival, Williams College,
 Restaurants, shops and the Clark Art Institute. A five minute drive will bring you to Mass MoCA. Located
