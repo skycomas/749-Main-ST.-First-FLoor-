@@ -6,7 +6,7 @@ Available 1/1/26 fully furnished</p>
 This beautiful flat is located just steps from the Williamstown Theater Festival, Williams College,
 Restaurants, shops and the Clark Art Institute. A five minute drive will bring you to Mass MoCA. Located
 on the first floor of a classic New England home, you will be just steps away from all the summertime fun
-in Williamstown. Apt. is currently furnished.
+in Williamstown. Apt. is currently furnished. Laundry included in unit.  2 Off street, reserved parking spaces included
 
 Walk to campus and enjoy 2 reserved parking spots. Full laundry on-site. First, Last and Security deposit
 required. $1,699/mo. No smoking no pets please contact thomasjelder@hotmail.com or 413.207.7676
